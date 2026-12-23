@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rols · Correo «Pedido enviado»</title>
+<style>
+  body{margin:0;background:#f2ede7;font-family:'Montserrat','Roboto',Arial,sans-serif;color:#333a3c;}
+  header{padding:32px 20px 8px;text-align:center;}
+  h1{font-size:22px;font-weight:500;margin:0 0 6px;} header p{margin:0;font-size:14px;color:#5f6668;}
+  main{display:flex;flex-wrap:wrap;justify-content:center;gap:40px;padding:24px 0 48px;align-items:flex-start;}
+  section{width:600px;max-width:100%;} h2{font-size:16px;font-weight:500;margin:0 0 12px;text-align:center;}
+  iframe{display:block;width:100%;height:1900px;border:0;}
+</style>
+</head>
+<body>
+<header><h1>Correo «Pedido enviado»</h1><p>Ejemplo con datos inventados</p></header>
+<main>
+  <section><h2>Muestras</h2><iframe scrolling="no" src="muestras.html" title="Correo de muestras"></iframe></section>
+  <section><h2>Alfombras</h2><iframe scrolling="no" src="alfombra.html" title="Correo de alfombras"></iframe></section>
+</main>
+<script>
+  document.querySelectorAll("iframe").forEach(function (f) {
+    function alto() { var d = f.contentDocument; if (d && d.body) { f.style.height = "0"; f.style.height = d.documentElement.scrollHeight + "px"; } }
+    f.addEventListener("load", alto); window.addEventListener("resize", alto); alto();
+  });
+</script>
+</body>
+</html>
